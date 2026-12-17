@@ -1,5 +1,19 @@
 # Pathfinding Visualizer
 
+Finds the shortest path from the start node to the target and visualizes the search.
+
+## Run locally
+
+Run `npm install`, then `node server.js` (or the scripts in `package.json`).
+
+## Author
+
+Built by [Amna Khan](https://github.com/AmnaKhan1323) — [Portfolio](https://amnakhan1323.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/amna-khan-38843b204)
+
+---
+
+# Pathfinding Visualizer
+
 Welcome to Pathfinding Visualizer! I built this application because I was fascinated by pathfinding algorithms, and I wanted to visualize them in action. I hope that you enjoy playing around with this visualization tool just as much as I enjoyed building it. You can access it here (use Google Chrome!): https://amnakhan1323.github.io/Pathfinding-Visualizer/ 
 
 ## Meet the Algorithms
